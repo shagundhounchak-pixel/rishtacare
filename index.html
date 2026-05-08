@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rishta Care — Where Relationships Rise Above</title>
+  <meta name="description" content="Rishta Care offers modern relationship counseling, couples therapy, and self-love coaching with a fresh, innovative approach. Let your love defy gravity." />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💕</text></svg>" />
+</head>
+<body>
+
+  <!-- ============ NAVBAR ============ -->
+  <nav class="navbar" id="navbar">
+    <div class="container">
+      <a href="#hero" class="nav-logo">
+        <span class="heart-icon">💕</span>
+        <span>Rishta</span>Care
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#hero" class="active">Home</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#testimonials">Stories</a></li>
+        <li><a href="#contact" class="btn btn-primary" style="padding:10px 24px; font-size:0.9rem;">Book a Session</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ============ HERO SECTION ============ -->
+  <section class="hero" id="hero">
+    <canvas id="particles-canvas"></canvas>
+
+    <!-- Floating hearts (Animation #6) -->
+    <div class="floating-hearts">
+      <span class="floating-heart" style="top:15%;left:10%;--dur:5s;--delay:0s;">💗</span>
+      <span class="floating-heart" style="top:60%;left:20%;--dur:7s;--delay:1s;">💖</span>
+      <span class="floating-heart" style="top:30%;left:75%;--dur:6s;--delay:0.5s;">💕</span>
+      <span class="floating-heart" style="top:70%;left:85%;--dur:8s;--delay:2s;">💓</span>
+      <span class="floating-heart" style="top:45%;left:50%;--dur:5.5s;--delay:1.5s;">💗</span>
+      <span class="floating-heart" style="top:80%;left:35%;--dur:9s;--delay:0.8s;">💖</span>
+      <span class="floating-heart" style="top:20%;left:60%;--dur:6.5s;--delay:2.5s;">💕</span>
+      <span class="floating-heart" style="top:50%;left:90%;--dur:7.5s;--delay:0.3s;">💓</span>
+    </div>
+
+    <div class="container" style="display:flex;align-items:center;min-height:100vh;position:relative;z-index:2;">
+      <div class="hero-content">
+        <p class="section-tag reveal">✦ Modern Relationship Care</p>
+        <h1 class="hero-title">
+          Let Your Love<br /><span class="highlight">Defy Gravity</span>
+        </h1>
+        <p class="hero-subtitle reveal">
+          Rishta Care blends modern counseling with heartfelt guidance to help your relationships rise above challenges — weightlessly, beautifully.
+        </p>
+        <div class="hero-buttons reveal">
+          <a href="#contact" class="btn btn-primary">Start Your Journey ✦</a>
+          <a href="#services" class="btn btn-outline">Explore Services</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Hero decorative graphic -->
+    <div class="hero-graphic">
+      <div class="hero-graphic-inner">
+        <div class="hero-ring hero-ring-1"></div>
+        <div class="hero-ring hero-ring-2"></div>
+        <div class="hero-ring hero-ring-3"></div>
+        <div class="hero-ring-center">💕</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SERVICES SECTION ============ -->
+  <section class="services" id="services">
+    <div class="container">
+      <div class="services-header reveal">
+        <p class="section-tag">✦ What We Offer</p>
+        <h2 class="section-title">Services That Elevate<br />Your Relationships</h2>
+        <p class="section-desc">From couples therapy to self-growth coaching, we provide expert guidance that lifts your bond to new heights.</p>
+      </div>
+      <div class="services-grid">
+        <div class="service-card reveal">
+          <div class="service-icon">💑</div>
+          <h3>Couples Counseling</h3>
+          <p>Navigate conflicts, rebuild trust, and strengthen emotional bonds through guided sessions designed for both partners.</p>
+        </div>
+        <div class="service-card reveal">
+          <div class="service-icon">💍</div>
+          <h3>Pre-Marriage Guidance</h3>
+          <p>Build a strong foundation before you say "I do" with sessions covering communication, expectations, and shared goals.</p>
+        </div>
+        <div class="service-card reveal">
+          <div class="service-icon">🏡</div>
+          <h3>Family Harmony</h3>
+          <p>Resolve family dynamics, bridge generational gaps, and create a peaceful home environment for everyone.</p>
+        </div>
+        <div class="service-card reveal">
+          <div class="service-icon">🌸</div>
+          <h3>Self-Love Coaching</h3>
+          <p>Before you can love others, love yourself. Our coaching helps you build confidence, set boundaries, and find inner peace.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ ABOUT SECTION ============ -->
+  <section class="about" id="about">
+    <div class="container">
+      <div class="about-wrapper">
+        <div class="about-visual reveal">
+          <div class="about-image-frame" id="aboutImage">
+            <div class="about-image-art">
+              <div class="about-art-circle about-art-circle-1"></div>
+              <div class="about-art-circle about-art-circle-2"></div>
+              <div class="about-art-heart">💕</div>
+            </div>
+          </div>
+          <div class="about-float-badge">
+            <div class="badge-number">10+</div>
+            <div class="badge-text">Years of Trust</div>
+          </div>
+        </div>
+        <div class="about-text">
+          <p class="section-tag reveal">✦ Our Story</p>
+          <h2 class="section-title reveal">Lifting Relationships<br />Since 2015</h2>
+          <p class="section-desc reveal">
+            Rishta Care was born from a simple belief — every relationship deserves the chance to soar. We combine empathetic listening with evidence-based techniques to help couples and families break through the weight of conflict and rediscover the joy of connection.
+          </p>
+          <div class="about-features reveal">
+            <div class="about-feature">
+              <div class="feat-icon">🎓</div>
+              <div class="feat-text">Licensed & Certified Counselors</div>
+            </div>
+            <div class="about-feature">
+              <div class="feat-icon">🔒</div>
+              <div class="feat-text">100% Confidential Sessions</div>
+            </div>
+            <div class="about-feature">
+              <div class="feat-icon">🌍</div>
+              <div class="feat-text">Online & In-Person Available</div>
+            </div>
+            <div class="about-feature">
+              <div class="feat-icon">💬</div>
+              <div class="feat-text">24/7 Chat Support for Members</div>
+            </div>
+          </div>
+          <a href="#contact" class="btn btn-primary reveal">Connect With Us ✦</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ STATS SECTION ============ -->
+  <section class="stats" id="stats">
+    <div class="container">
+      <div class="stats-grid">
+        <div class="stat-item reveal">
+          <div class="stat-number" data-target="5000">0</div>
+          <div class="stat-label">Happy Couples</div>
+        </div>
+        <div class="stat-item reveal">
+          <div class="stat-number" data-target="12000">0</div>
+          <div class="stat-label">Sessions Completed</div>
+        </div>
+        <div class="stat-item reveal">
+          <div class="stat-number" data-target="10">0</div>
+          <div class="stat-label">Years of Experience</div>
+        </div>
+        <div class="stat-item reveal">
+          <div class="stat-number" data-target="98">0</div>
+          <div class="stat-label">% Client Satisfaction</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ TESTIMONIALS SECTION ============ -->
+  <section class="testimonials" id="testimonials">
+    <div class="container">
+      <div class="testimonials-header reveal">
+        <p class="section-tag">✦ Love Stories</p>
+        <h2 class="section-title">What Our Clients Say</h2>
+        <p class="section-desc">Real stories from real couples who found their way back to each other with Rishta Care.</p>
+      </div>
+      <div class="testimonial-carousel reveal">
+        <div class="testimonial-track" id="testimonialTrack">
+          <div class="testimonial-card">
+            <div class="testimonial-stars">★★★★★</div>
+            <p class="testimonial-text">"Rishta Care literally saved our marriage. After 8 years of struggling, their counselors helped us rediscover why we fell in love. We feel weightless — like our problems just floated away."</p>
+            <div class="testimonial-author">
+              <div class="testimonial-avatar">RA</div>
+              <div>
+                <div class="testimonial-name">Rahul & Ananya</div>
+                <div class="testimonial-role">Married 10 years</div>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-card">
+            <div class="testimonial-stars">★★★★★</div>
+            <p class="testimonial-text">"The pre-marriage guidance was the best investment we made. We walked into our wedding with clarity, confidence, and zero doubts. Thank you, Rishta Care!"</p>
+            <div class="testimonial-author">
+              <div class="testimonial-avatar">PS</div>
+              <div>
+                <div class="testimonial-name">Priya & Sameer</div>
+                <div class="testimonial-role">Newlyweds</div>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-card">
+            <div class="testimonial-stars">★★★★★</div>
+            <p class="testimonial-text">"Family harmony sessions brought my parents and me closer than ever. The generational gap we thought was impossible to bridge? Rishta Care made it feel effortless."</p>
+            <div class="testimonial-author">
+              <div class="testimonial-avatar">NK</div>
+              <div>
+                <div class="testimonial-name">Nisha K.</div>
+                <div class="testimonial-role">Family sessions client</div>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-card">
+            <div class="testimonial-stars">★★★★★</div>
+            <p class="testimonial-text">"Self-love coaching changed everything for me. I learned to set boundaries, value myself, and eventually attract a healthy, loving relationship. Truly transformative."</p>
+            <div class="testimonial-author">
+              <div class="testimonial-avatar">DM</div>
+              <div>
+                <div class="testimonial-name">Deepa M.</div>
+                <div class="testimonial-role">Self-love coaching client</div>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-card">
+            <div class="testimonial-stars">★★★★★</div>
+            <p class="testimonial-text">"After our long-distance relationship hit rock bottom, Rishta Care's online sessions gave us the tools to reconnect. We're now happily living together."</p>
+            <div class="testimonial-author">
+              <div class="testimonial-avatar">AV</div>
+              <div>
+                <div class="testimonial-name">Arjun & Vanya</div>
+                <div class="testimonial-role">Together 5 years</div>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-card">
+            <div class="testimonial-stars">★★★★★</div>
+            <p class="testimonial-text">"I was skeptical at first, but the warmth and professionalism of the Rishta Care team won me over. My partner and I communicate so much better now."</p>
+            <div class="testimonial-author">
+              <div class="testimonial-avatar">KR</div>
+              <div>
+                <div class="testimonial-name">Kabir & Riya</div>
+                <div class="testimonial-role">Engaged couple</div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="carousel-controls">
+          <button class="carousel-btn" id="carouselPrev" aria-label="Previous testimonial">←</button>
+          <button class="carousel-btn" id="carouselNext" aria-label="Next testimonial">→</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CONTACT / CTA SECTION ============ -->
+  <section class="contact" id="contact">
+    <div class="contact-decor contact-decor-1"></div>
+    <div class="contact-decor contact-decor-2"></div>
+    <div class="container" style="position:relative;z-index:1;">
+      <div class="contact-wrapper">
+        <div class="contact-form reveal">
+          <p class="section-tag">✦ Get In Touch</p>
+          <h2 class="section-title" style="font-size:1.8rem;">Book a Free Consultation</h2>
+          <p class="section-desc" style="font-size:0.95rem;">Take the first step towards a healthier, happier relationship. Fill the form and we'll reach out within 24 hours.</p>
+          <form id="contactForm">
+            <div class="form-group">
+              <label for="name">Full Name</label>
+              <input type="text" id="name" placeholder="Enter your name" required />
+            </div>
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" placeholder="you@example.com" required />
+            </div>
+            <div class="form-group">
+              <label for="phone">Phone Number</label>
+              <input type="tel" id="phone" placeholder="+91 XXXXX XXXXX" />
+            </div>
+            <div class="form-group">
+              <label for="service">Service Interested In</label>
+              <select id="service">
+                <option value="">Select a service</option>
+                <option value="couples">Couples Counseling</option>
+                <option value="premarriage">Pre-Marriage Guidance</option>
+                <option value="family">Family Harmony</option>
+                <option value="selflove">Self-Love Coaching</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="message">Your Message</label>
+              <textarea id="message" placeholder="Tell us a little about what you're going through..."></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;">Send Message ✦</button>
+          </form>
+        </div>
+        <div class="contact-info reveal">
+          <h3>Let's Rise Together</h3>
+          <p>Whether you're navigating a tough patch or simply want to strengthen your bond, we're here for you — always.</p>
+          <div class="info-items">
+            <div class="info-item">
+              <div class="info-icon">📍</div>
+              <div class="info-text">
+                <strong>Visit Us</strong>
+                <span>123 Love Lane, New Delhi, India</span>
+              </div>
+            </div>
+            <div class="info-item">
+              <div class="info-icon">📞</div>
+              <div class="info-text">
+                <strong>Call Us</strong>
+                <span>+91 98765 43210</span>
+              </div>
+            </div>
+            <div class="info-item">
+              <div class="info-icon">✉️</div>
+              <div class="info-text">
+                <strong>Email Us</strong>
+                <span>hello@rishtacare.com</span>
+              </div>
+            </div>
+            <div class="info-item">
+              <div class="info-icon">🕐</div>
+              <div class="info-text">
+                <strong>Working Hours</strong>
+                <span>Mon – Sat, 9 AM – 8 PM</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#hero" class="nav-logo">
+            <span class="heart-icon">💕</span>
+            <span>Rishta</span>Care
+          </a>
+          <p>Helping relationships defy gravity since 2015. Because every love story deserves to soar.</p>
+          <div class="footer-social">
+            <div class="social-icon" title="Instagram">📸</div>
+            <div class="social-icon" title="Twitter">🐦</div>
+            <div class="social-icon" title="Facebook">📘</div>
+            <div class="social-icon" title="YouTube">🎥</div>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Services</h4>
+          <a href="#services">Couples Counseling</a>
+          <a href="#services">Pre-Marriage Guidance</a>
+          <a href="#services">Family Harmony</a>
+          <a href="#services">Self-Love Coaching</a>
+        </div>
+        <div class="footer-col">
+          <h4>Company</h4>
+          <a href="#about">About Us</a>
+          <a href="#testimonials">Success Stories</a>
+          <a href="#">Careers</a>
+          <a href="#">Blog</a>
+        </div>
+        <div class="footer-col">
+          <h4>Support</h4>
+          <a href="#">FAQ</a>
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+          <a href="#contact">Contact</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 Rishta Care. All rights reserved. Made with 💕</p>
+        <p>Crafted with antigravity love.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============ CHATBOT WIDGET ============ -->
+  <div class="chatbot-widget" id="chatbotWidget">
+    <div class="chatbot-window" id="chatbotWindow">
+      <div class="chatbot-header">
+        <div class="chatbot-header-info">
+          <span class="chatbot-header-dot"></span>
+          <span class="chatbot-header-title">Rishta Care Assistant</span>
+        </div>
+        <button class="chatbot-close-btn" id="chatbotClose" aria-label="Close chat">✕</button>
+      </div>
+      <div class="chatbot-body">
+        <iframe
+          src="https://www.chatbase.co/chatbot-iframe/CIMpGgxxm4JQnEYGFyxQc"
+          width="100%"
+          style="height: 100%; min-height: 500px"
+          frameborder="0"
+          allow="microphone"
+        ></iframe>
+      </div>
+    </div>
+    <button class="chatbot-toggle" id="chatbotToggle" aria-label="Open chat assistant">
+      <span class="chatbot-toggle-icon" id="chatbotIcon">💬</span>
+      <span class="chatbot-toggle-pulse"></span>
+    </button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
